@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sebuah pesan tulus dari hati yang ingin disampaikan dengan cara yang manis dan ringan.">
+    <title>Untuk Kamu 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Animation -->
+    <div class="floating-hearts">
+        <span class="heart">💖</span>
+        <span class="heart">💕</span>
+        <span class="heart">💗</span>
+        <span class="heart">💝</span>
+        <span class="heart">💖</span>
+        <span class="heart">💕</span>
+    </div>
+
+   <!-- AUDIO -->
+<audio id="backgroundMusic" preload="metadata">
+    <source src="amin-palingserius.mp3.mp3" type="audio/mpeg">
+    <!-- Browser fallback jika audio tidak didukung -->
+    Browser kamu tidak mendukung pemutar audio.
+</audio>
+
+<!-- 
+  Jawaban & Revisi:
+  1. HTML: Struktur sudah benar. Tag <audio> sudah ada, dan file .mp3 benar.
+  2. CSS: Sudah ok, style untuk audio-player-container dll ada dan style audio-player juga sudah diatur.
+  3. JS: Dari context, player di-handle oleh script.js yang cukup lengkap, mulai dari play/pause, slider, volume, dst.
+     Otomatisasi auto-play lewat JS kemungkinan tetap akan gagal di browser modern, itu normal & BUKAN kesalahan kode.
+     User perlu klik play dulu (autoplay diblokir browser jika audio tidak mute).
+  4. Tidak ada error fatal baik di HTML, JS, atau CSS kamu dalam konteks pemutaran musik dan custom player.
+  5. Tidak perlu <script> tambahan manual autoplay, karena script.js sudah atur play/pause/slider dkk.
+
+  Jadi, semua sudah benar. Musik akan bisa diputar user dengan menekan tombol play.
+  Autoplay tidak berjalan? Itu perilaku browser modern, bukan error di kode kamu.
+-->
+
+<div id="audioPlayerContainer" class="audio-player-container">
+    <button id="audioToggle" class="audio-toggle">🎵</button>
+
+    <div class="audio-player">
+        <div class="audio-controls">
+
+            <div class="audio-info">
+                <span class="audio-title">Untuk Kamu 🤍</span>
+                <span id="audioTime" class="audio-time">0:00 / 0:00</span>
+            </div>
+
+            <div class="audio-progress-container">
+                <input type="range" id="audioProgress" class="audio-progress" value="0">
+            </div>
+
+            <div class="audio-buttons">
+                <button id="playPauseBtn" class="audio-btn">
+                    <span id="playPauseIcon">▶</span>
+                </button>
+
+                <div class="volume-control">
+                    <button id="volumeBtn" class="audio-btn volume-btn">
+                        <span id="volumeIcon">🔊</span>
+                    </button>
+                    <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50">
+                </div>
+            </div>
+
+            <div class="audio-note">
+                Lagu ini aku pilih dengan hati.
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+    <!-- Opening Section -->
+    <section class="opening">
+        <div class="container">
+            <div class="opening-content">
+                <h1 class="main-title">Hai adek...💕</h1>
+                <p class="opening-text">
+                    Aku paham kesederhanaan lebih nyaman buat kamu.
+Ada satu hal kecil yang ingin aku sampaikan, dengan caraku sendiri.😊
+                </p>
+                <div class="scroll-hint">↓ Scroll pelan-pelan ya ↓</div>
+                <div class="scroll-hint">🎶jangan lupa putar lagu untuk menemani perjalananmu🎶</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenangan Lucu Section -->
+    <section class="memories">
+        <div class="container">
+            <h2 class="section-title">Kenangan Kecil yang membuat aku Senyum 😊</h2>
+            <div class="memories-grid">
+                <article class="memory-card">
+                    <div class="card-icon">⭐</div>
+                    <h3>Momen Kecil</h3>
+                    <p>Waktu kita ngobrol sampai lupa waktu, jalan jalan walau gak ada tujuan, ketemuan walau gak tau mau ngapai, ketawa bareng karena hal receh. 
+                    Momen-momen kecil itu yang bikin hariku lebih cerah.</p>
+                </article>
+                <article class="memory-card">
+                    <div class="card-icon">😄</div>
+                    <h3>Kebiasaan Lucu</h3>
+                    <p>Cara kamu ketawa, senyuman manis kamu, saat kamu ngodein aku atau butuh bantuan aku dan ekspresi wajah pas lagi mikir sesuatu. 
+                    Hal-hal sederhana itu yang bikin aku selalu ingat kamu.</p>
+                </article>
+                <article class="memory-card">
+                    <div class="card-icon">💭</div>
+                    <h3>Hal Sederhana</h3>
+                    <p>percakapan harian kita yang begitu ringan namun menyenangkan, "mass..menurut kamu..", " tuhkan nggak sayang..", "mass tau gak??"
+                    Hal-hal kecil yang mungkin kamu nggak sadar, tapi berarti banget buat aku.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Foto & Video Section -->
+    <section class="media">
+        <div class="container">
+            <h2 class="section-title">Kenangan dalam Foto & Video 📸</h2>
+            <p class="media-intro">Beberapa momen yang aku simpan dengan hati-hati...</p>
+            
+            <!-- Photo Gallery -->
+            <div class="photo-gallery">
+                <h3 class="gallery-title">Foto-Foto Kita 💕</h3>
+                <div class="gallery-grid">
+                    <div class="photo-item">
+                        <img src="IMG_2798.JPG" alt="Kenangan 1" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Momen pertama kita, anter jemput naik KRL...</p>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="IMG_3415.jpg" alt="Kenangan 2" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Kamu yang magang di DPR tetap anter jemput...</p>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="IMG_3801.jpg" alt="Kenangan 3" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Hal sederhana yang berarti...</p>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="IMG_4760.jpg" alt="Kenangan 4" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">kamu yang selalu support kegiatan aku...</p>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="IMG_4799.JPG" alt="Kenangan 5" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">sungguh cantiknya dirimu yang tak pernah pudar dimataku...</p>
+                        </div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="IMG_4994.JPG" alt="Kenangan 6" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">aku yang selalu memperhatikanmu dari jauh, sebegitu kagum dan kecintaannya diriku kepadamu... 💖</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="video-section">
+                <h3 class="gallery-title">Video Kenangan 🎬</h3>
+                <div class="video-container">
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <!-- 
+                                Masalah utamanya: <source src=""> tidak berisi file video apapun, 
+                                jadi videonya tidak bisa dimunculkan.
+                                Solusi: isi src dengan path ke file video.
+                                Misal: src="IMG_2964.mp4" jika file ada di folder yang sama dengan HTML.
+                            -->
+                            <video class="video-player" controls poster="IMG_2964.jpg">
+                                <source src="IMG_2964.mp4" type="video/mp4">
+                                Browser kamu tidak mendukung video player.
+                            </video>
+                        </div>
+                        <p class="video-caption">Video kenangan kita yang pertama...</p>
+                    </div>
+                    <div class="video-item">
+                        <div class="video-wrapper">
+                            <!-- Pastikan isi src di source diisi dengan path ke video yang ingin ditampilkan -->
+                            <video class="video-player" controls poster="kecintaan.jpg">
+                                <source src="0101.mp4" type="video/mp4">
+                                Browser kamu tidak mendukung video player.
+                            </video>
+                        </div>
+                        <p class="video-caption">Aku yang selalu kecintaan sama kamu...</p>
+                    </div>
+                </div>
+                <p class="video-note">
+                    💗 <strong>Bukan Janji, Hanya Kejujuran</strong>💗<br>
+                    <em>
+                        Video ini mungkin singkat, tapi setiap detiknya jujur dari hatiku.
+Aku tahu, setelah kita kembali, perasaanmu belum sepenuhnya pulih.
+Aku mengerti jika hatimu masih lelah, masih marah, dan belum siap merasakan apa pun.
+Aku tidak datang untuk menuntut kehangatan, apalagi memaksa kamu merasa.
+Aku memilih bertahan dengan lebih dewasa, sambil belajar memperbaiki diri melalui sikap, bukan janji.<br>
+                    </em>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Jujur Section -->
+    <section class="honest">
+        <div class="container">
+            <h2 class="section-title">Aku Mau Jujur... 💭</h2>
+            <div class="honest-content">
+                <div class="honest-card">
+                    <p class="honest-text">
+                        Aku tahu, mungkin aku selalu buat kamu kecewa atau kesal. 
+                        Aku nggak sempurna, dan aku sadar itu. Tapi yang pasti, 
+                        aku nggak pernah sengaja mau nyakitin kamu.
+                    </p>
+                    <p class="honest-text">
+                        Kalau ada yang salah, itu salahku. Aku nggak mau nyalahin siapa-siapa, 
+                        apalagi kamu. Aku cuma mau bilang... maaf, kalau aku masih banyak kurangnya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kenapa Kamu Penting Section -->
+    <section class="important">
+        <div class="container">
+            <h2 class="section-title">Kenapa Kamu Penting? 🌟</h2>
+            <div class="important-content">
+                <div class="important-list">
+                    <div class="important-item">
+                        <span class="item-icon">💖</span>
+                        <p>Karena kamu bikin hariku lebih berwarna, bahkan di hari-hari yang biasa aja.</p>
+                    </div>
+                    <div class="important-item">
+                        <span class="item-icon">✨</span>
+                        <p>Karena obrolan sama kamu itu selalu bikin aku senyum, tanpa harus dipaksa.</p>
+                    </div>
+                    <div class="important-item">
+                        <span class="item-icon">🌙</span>
+                        <p>Karena kamu nggak cuma bikin aku senang, tapi juga bikin aku merasa... berarti.</p>
+                    </div>
+                    <div class="important-item">
+                        <span class="item-icon">🌈</span>
+                    <p>Karena dengan cara kamu yang sederhana, kamu udah buat perubahan besar untuk aku.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Interaktif Section -->
+    <section class="interactive">
+        <div class="container">
+            <h2 class="section-title">Coba Klik Tombol Ini... 😊</h2>
+            <div class="buttons-container">
+                <button class="fun-button" id="smileBtn">
+                    <span class="btn-icon">😊</span>
+                    Aku Senyum Dikit
+                </button>
+                <button class="fun-button" id="angryBtn">
+                    <span class="btn-icon">😤</span>
+                    Aku Masih Marah Tapi Baca
+                </button>
+                <button class="fun-button" id="laughBtn">
+                    <span class="btn-icon">😂</span>
+                    Aku Ketawa
+                </button>
+            </div>
+            <div class="message-display" id="messageDisplay"></div>
+        </div>
+    </section>
+
+    <!-- Penutup Section -->
+    <section class="closing">
+        <div class="container">
+            <div class="closing-content">
+                <h2 class="closing-title">Terima Kasih Sudah Baca... 💕</h2>
+                <p class="closing-text">
+                    Aku sadar komunikasi kita sekarang mungkin belum sama seperti dulu.
+                    Tapi aku menghargai setiap ruang kecil yang kamu izinkan.
+                    
+                    Aku nyaman dengan ritme ini, pelan tapi jujur.
+                    Kamu tidak perlu jadi apa-apa, dan aku tidak menunggu lebih dari yang kamu sanggup.
+                    
+                    Selama kita masih bisa saling menyapa dengan tenang, itu sudah berarti banyak buatku.
+                </p>
+                <p class="closing-text">
+                    Aku cuma mau kamu tahu... perasaan aku itu nyata.  Biarlah pesan ini hadir sebentar, lalu tenang kembali.
+                </p>
+                <p class="closing-text closing-highlight">
+                    Yang penting, kamu tahu bahwa kamu sangat berarti untukku. Dan itu memang nyata adanya. 💖
+                </p>
+                <div class="closing-heart">💝</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Dibuat dengan cinta, ketulusan, dan kejujuran hati💕</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
